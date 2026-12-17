@@ -8,7 +8,8 @@ body{background:radial-gradient(900px 420px at 88% -90px,rgba(var(--aRgb),.16),t
 body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(var(--aRgb),.22) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent 65%);mask-image:linear-gradient(#000,transparent 65%)}
 
 /* Üst çubuk: logonun yanında "Atölye" rozeti */
-.logo{display:inline-flex;align-items:center;gap:10px}
+.logo{display:inline-flex;align-items:center}
+.logo::after{margin-left:10px}
 .logo-dot{display:none}
 .logo::after{content:'Atölye';font:700 .62rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:7px;color:var(--on-accent);background:linear-gradient(135deg,var(--accent),var(--g2))}
 @media(max-width:560px){.navbtn.on{display:none}}
@@ -143,3 +144,19 @@ main.tez{max-width:1220px}
 [data-theme="light"] #emB stop:first-child{stop-color:#a8917a}
 [data-theme="light"] #emB stop:last-child{stop-color:#6e5a46}
 .tez-emb circle{fill:var(--surface)}
+.hero3.sub{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+
+
+.hero3.sub{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.sub .cta .hint{flex:0 1 auto}
+
+.topline{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.topline .emb{margin:0}
+.topline .chip{margin:0}
+
+.topline{margin-bottom:14px}
+.sub .lead{margin-top:16px}
+.sub .cta{margin-top:26px;row-gap:14px}
+.sub .facts{margin-top:22px}
+.topline{gap:24px}
+.topline .chip{padding:9px 18px}

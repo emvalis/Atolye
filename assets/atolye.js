@@ -23,8 +23,16 @@
       if (knob && !reduce) { knob.classList.remove('spin'); void knob.offsetWidth; knob.classList.add('spin'); }
     };
     if (document.startViewTransition && !reduce) {
+      const b = tog.getBoundingClientRect();
+      const x = b.left + b.width / 2, y = b.top + b.height / 2;
+      const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
       root.classList.add('theme-vt');
-      document.startViewTransition(apply).finished.finally(() => root.classList.remove('theme-vt'));
+      const vt = document.startViewTransition(apply);
+      vt.ready.then(() => root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+        { duration: 700, easing: 'cubic-bezier(.65,0,.25,1)', pseudoElement: '::view-transition-new(root)' }
+      )).catch(() => {});
+      vt.finished.finally(() => root.classList.remove('theme-vt'));
     } else apply();
   }
   if (tog) {
