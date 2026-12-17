@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#E8E6DF" id="themeColorMeta">
+<meta name="theme-color" content="#F5EFE4" id="themeColorMeta">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔒%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,17 +13,14 @@
 (function(){var t=null;try{t=localStorage.getItem("emv")}catch(e){}
 if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";
 document.documentElement.setAttribute("data-theme",t);document.documentElement.classList.add("js");
-document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"})();
+document.getElementById("themeColorMeta").content=t==="dark"?"#110E0B":"#F5EFE4"})();
 </script>
 <title>EBYS Sınırsız Oturum | Emvalis Atölye</title>
 <meta name="description" content="EBYS oturum kapanma uyarısını tek bir yer imiyle devre dışı bırakma aracı.">
 <link rel="stylesheet" href="../assets/atolye.css">
+<link rel="stylesheet" href="../assets/atolye-theme.css">
 </head>
 <body>
-<svg id="contours" aria-hidden="true"></svg>
-<div class="grid" aria-hidden="true"></div>
-<div class="ruler top" aria-hidden="true"></div><div class="ruler left" aria-hidden="true"></div>
-<div class="cross a" aria-hidden="true"></div><div class="cross b" aria-hidden="true"></div><div class="cross c" aria-hidden="true"></div><div class="cross d" aria-hidden="true"></div>
 <header>
   <div class="bar">
     <a class="logo" href="https://emvalis.github.io/" aria-label="Emvalis ana sayfa">Em<b>valis</b><span class="logo-dot"></span></a>
@@ -34,12 +31,12 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
     </nav>
   </div>
 </header>
-<main class="wide">
+<main class="tez">
   <a class="back rv" style="--d:0" href="../"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Atölyeye dön</a>
 
-  <section class="hero2" style="margin-top:22px">
+  <section class="hero3 sub">
     <div>
-      <div class="emb lock rv" style="--d:0" aria-hidden="true"><i class="lk"><b class="shk"></b><b class="bdy"><b class="led"></b></b></i></div>
+      <div class="emb lock rv" aria-hidden="true"><i class="lk"><b class="shk"></b><b class="bdy"><b class="led"></b></b></i></div>
       <div class="chip rv" style="--d:0"><i></i>EBYS · Kurulum</div>
       <h1 class="rv" style="--d:1">EBYS oturumu<br><em>kapanmasın</em></h1>
       <p class="lead rv" style="--d:2">Bir süre işlem yapılmayınca çıkan "oturum sonlanacak" uyarısını tek bir yer imiyle devre dışı bırakın. Program kurmanız gerekmez.</p>
@@ -48,12 +45,13 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
         <span class="hint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Yer imleri çubuğuna sürükleyin</span>
         <a class="btn ghost" href="#kurulum">Adımları gör</a>
       </div>
-      <p class="mobnote">Bu yöntem bilgisayar tarayıcıları için hazırlandı. Telefon tarayıcılarında yer imi kodları genellikle çalışmaz.</p>
+      <div class="mobnote">Bu yöntem bilgisayar tarayıcıları için hazırlandı. Telefon tarayıcılarında yer imi kodları genellikle çalışmaz.<button class="btn g" id="share" type="button">Sayfayı bilgisayarıma gönder</button></div>
       <ul class="facts rv" style="--d:4">
         <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Program yok</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Tek tık</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Chrome · Edge · Firefox</li>
       </ul>
     </div>
-    <div class="demo rv" style="--d:3">
+    <div class="vitrin">
+    <div class="demo rv" style="--d:0">
       <div class="win" aria-hidden="true">
         <div class="wtop"><i></i><i></i><i></i><div class="url"><span class="u1">emvalis.github.io/atolye/ebys-sinirsiz-oturum/</span><span class="u2">ebyslinki.tkgm.gov.tr</span></div></div>
         <div class="wbm"><span class="bk hb">Haberler</span><span class="bk tk">Takvim</span><span class="bk eb"><em>2</em>EBYS</span><span class="bk me"><em>3</em>🔒 Ebys Açık Tut</span></div>
@@ -84,6 +82,7 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
         <div class="cp c4"><em>✓</em><span><b>Aktif</b> bildirimi çıkar. Sağ alttaki yazı durdukça oturum kapanmaz.</span></div>
         <div class="pg"><i></i></div>
       </div>
+    </div>
     </div>
   </section>
 
@@ -132,6 +131,12 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
       </section>
     </div>
   </div>
+  <h2 class="sec">Sorun mu yaşıyorsunuz?</h2>
+  <div class="faq"><details name="sss"><summary>Yer imine tıklayınca bir şey olmuyor</summary><p>EBYS sayfasının açık olduğundan ve yer imi adresinin javascript: ile başladığından emin olun.</p></details><details name="sss"><summary>Sağ alttaki yazı kayboldu</summary><p>Sayfa yenilenmiş ya da yeniden giriş yapılmış olabilir. Yer imine tekrar tıklayın.</p></details><details name="sss"><summary>Yer imleri çubuğu görünmüyor</summary><p>Ctrl + Shift + B tuşlarına basın.</p></details><details name="sss"><summary>Kurum bilgisayarında çalışmıyor</summary><p>Tarayıcı bu tür yer imlerini engelliyor olabilir. Kurumunuzun bilgi işlem birimine danışın.</p></details></div>
+  <section class="idea">
+    <div><h2>Çözülmedi mi?</h2><p>Yaşadığınız durumu yazın, aracı birlikte geliştirelim.</p></div>
+    <a class="btn p" href="https://emvalis.github.io/geri-bildirim/">Geri bildirim gönder</a>
+  </section>
 </main>
 <footer>
   <span>© Emvalis · Tapu ve Kadastro Programları</span>
@@ -154,6 +159,10 @@ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.tab,.pane').forEach(x=>x.classList.remove('on'));
  b.classList.add('on');document.getElementById(b.dataset.p).classList.add('on')});
 })();
+</script>
+<script>
+(()=>{const b=document.getElementById('share'),u=location.href.split('#')[0];
+b.onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);b.textContent='Bağlantı kopyalandı'}}catch(e){if(e.name!=='AbortError')b.textContent=u}}})();
 </script>
 </body>
 </html>
