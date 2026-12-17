@@ -7,7 +7,7 @@
 
   /* Tema: ana siteyle aynı "emv" anahtarı */
   const tog = $('#tog'), knob = $('#knob'), meta = $('#themeColorMeta');
-  const COLORS = { dark: '#080A0F', light: '#E8E6DF' };
+  const COLORS = { dark: '#110E0B', light: '#F5EFE4' };
   function paint(t) {
     root.setAttribute('data-theme', t);
     if (meta) meta.content = COLORS[t];
