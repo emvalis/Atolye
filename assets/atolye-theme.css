@@ -1,0 +1,87 @@
+/* Emvalis Atölye · kimlik katmanı (atolye.css'ten SONRA yüklenir) */
+[data-theme="light"]{--g2:#EA580C;--bg:#F5EFE4;--surface:#FFFCF7;--surface2:#EFE7D8;--border:rgba(60,35,10,.10);--border2:rgba(60,35,10,.18);--txt:#1C1510;--txt2:#4B3F33;--txt3:#6E6050;--accent:#C2410C;--aRgb:194,65,12;--pill:rgba(194,65,12,.10);--glow:0 0 0 1px rgba(194,65,12,.22),0 12px 28px rgba(194,65,12,.18);--nav:rgba(245,239,228,.78);--shadow:0 2px 14px rgba(60,35,10,.08);--on-accent:#fff}
+[data-theme="dark"]{--g2:#FBBF24;--bg:#110E0B;--surface:#1B1713;--surface2:#251F19;--border:rgba(255,235,210,.08);--border2:rgba(255,235,210,.15);--txt:#F6EFE5;--txt2:#BCAD99;--txt3:#917F6A;--accent:#FB923C;--aRgb:251,146,60;--pill:rgba(251,146,60,.14);--glow:0 0 0 1px rgba(251,146,60,.28),0 12px 28px rgba(251,146,60,.2);--nav:rgba(17,14,11,.78);--shadow:0 2px 14px rgba(0,0,0,.45);--on-accent:#1C1005}
+
+/* Ana siteden ayıran: harita/cetvel süsleri yok, sıcak atölye zemini var */
+#contours,.grid,.ruler,.cross{display:none!important}
+body{background:radial-gradient(900px 420px at 88% -90px,rgba(var(--aRgb),.16),transparent 70%),var(--bg)}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(var(--aRgb),.22) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent 65%);mask-image:linear-gradient(#000,transparent 65%)}
+
+/* Üst çubuk: logonun yanında "Atölye" rozeti */
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo-dot{display:none}
+.logo::after{content:'Atölye';font:700 .62rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:7px;color:var(--on-accent);background:linear-gradient(135deg,var(--accent),var(--g2))}
+@media(max-width:560px){.navbtn.on{display:none}}
+
+/* Amblem renkleri (JS dokunulmadan) */
+#emA stop:first-child{stop-color:#fdba74}#emA stop:last-child{stop-color:#ea580c}
+#emC stop:first-child{stop-color:#fde68a}#emC stop:last-child{stop-color:#f59e0b}
+
+/* ── Atölye ana sayfası ── */
+main.tez{max-width:1120px;padding:clamp(28px,7vh,72px) clamp(18px,3.2vw,44px) 56px}
+.hero3{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero3 h1{font-size:clamp(2.1rem,7vw,3.9rem);margin-top:18px}
+.hero3 .lead{max-width:540px}
+.stats{display:flex;gap:26px;margin-top:26px;list-style:none}
+.stats li{font:500 .72rem 'JetBrains Mono',monospace;color:var(--txt3);letter-spacing:.04em;display:flex;flex-direction:column;gap:2px}
+.stats b{font:800 1.7rem 'Sora',sans-serif;letter-spacing:-.04em;color:var(--txt)}
+.tez-emb{justify-self:center;width:min(100%,290px);aspect-ratio:1;border-radius:38px;display:grid;place-items:center;background:radial-gradient(70% 70% at 30% 25%,rgba(var(--aRgb),.4),transparent 70%),linear-gradient(160deg,#2b1d12,#0f0a06);border:1px solid rgba(255,220,180,.2);box-shadow:0 30px 60px -28px rgba(var(--aRgb),.75),inset 0 1px 0 rgba(255,255,255,.18)}
+.tez-emb svg{width:78%;height:78%;overflow:visible;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.tez-emb svg g{transform-box:fill-box;transform-origin:center}
+.tez-emb .gA{animation:tz 40s linear infinite}.tez-emb .gB{animation:tz 22s linear infinite reverse}.tez-emb .gC{animation:tz 18s linear infinite reverse}
+@keyframes tz{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.tez-emb g{animation:none!important}}
+
+.tbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:clamp(30px,5vw,50px) 0 18px}
+.sch{position:relative;flex:1 1 260px}
+.sch svg{position:absolute;left:15px;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:var(--txt3);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.sch input{-webkit-appearance:none;appearance:none;width:100%;height:50px;padding:0 48px 0 46px;border-radius:14px;border:1px solid var(--border2);background:var(--surface);color:var(--txt);font:500 .9rem 'Sora',sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+.sch input:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--aRgb),.14)}
+.sch kbd{position:absolute;right:13px;top:50%;transform:translateY(-50%);font:600 .65rem 'JetBrains Mono',monospace;color:var(--txt3);border:1px solid var(--border2);border-radius:6px;padding:2px 7px;background:var(--surface2);pointer-events:none}
+.seg{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--surface2);border:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none;height:40px;padding:0 15px;border:0;border-radius:10px;background:transparent;color:var(--txt2);font:600 .78rem 'Sora',sans-serif;cursor:pointer;display:inline-flex;gap:7px;align-items:center;transition:background .2s,color .2s}
+.seg button em{font:600 .62rem 'JetBrains Mono',monospace;font-style:normal;opacity:.7}
+.seg button.on{background:var(--surface);color:var(--accent);box-shadow:var(--shadow)}
+
+.cat{display:grid;gap:12px}
+.row{position:relative;display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:6px 20px;padding:18px 22px 18px 18px;border-radius:20px;background:var(--surface);border:1px solid var(--border2);box-shadow:var(--shadow);overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .2s,box-shadow .25s}
+.row[hidden]{display:none}
+.row::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(var(--accent),var(--g2));opacity:0;transition:opacity .2s}
+a.row:hover,a.row:focus-visible{transform:translateY(-2px);border-color:rgba(var(--aRgb),.5);box-shadow:var(--glow)}
+a.row:hover::before{opacity:1}
+.row .no{font:600 .72rem 'JetBrains Mono',monospace;color:var(--txt3);width:22px}
+.row .ic2{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:var(--pill);border:1px solid rgba(var(--aRgb),.24);color:var(--accent)}
+.row .ic2 svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.row h3{font-size:1.06rem;font-weight:700;letter-spacing:-.025em}
+.row .tx p{margin-top:4px;font-size:.84rem;line-height:1.6;color:var(--txt2);max-width:620px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font:600 .62rem 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;border:1px solid var(--border2);color:var(--txt3)}
+.tag.ok{color:#15803D;border-color:rgba(34,197,94,.4);background:rgba(34,197,94,.1)}
+[data-theme="dark"] .tag.ok{color:#4ADE80}
+.go2{display:inline-grid;grid-auto-flow:column;gap:8px;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--g2));color:var(--on-accent);font:700 .84rem 'Sora',sans-serif;transition:transform .25s}
+.go2 b{display:none}.go2 svg{width:18px;height:18px}
+a.row:hover .go2{transform:translateX(4px)}
+.row.soon{border-style:dashed;box-shadow:none;background:transparent}
+.row.soon .ic2{filter:grayscale(1);opacity:.65}
+.empty{display:none;text-align:center;padding:36px 0;color:var(--txt3);font-size:.9rem}
+
+.idea{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 28px;border-radius:24px;color:#F6EFE5;position:relative;overflow:hidden;border:1px solid rgba(255,220,180,.16);background:radial-gradient(60% 160% at 100% 0%,rgba(var(--aRgb),.35),transparent 60%),linear-gradient(135deg,#2a1b0f,#120c07)}
+.idea h2{font-size:1.25rem;font-weight:800;letter-spacing:-.035em}
+.idea p{margin-top:6px;font-size:.86rem;line-height:1.6;color:#d8c8b2;max-width:520px}
+.idea .btn{flex:none}
+
+@media(max-width:860px){
+  .hero3{grid-template-columns:1fr}
+  .tez-emb{order:-1;justify-self:start;width:104px;border-radius:30px}
+}
+@media(max-width:640px){
+  .tbar{gap:10px}.seg{width:100%}.seg button{flex:1}
+  .row{grid-template-columns:56px 1fr;gap:14px;padding:16px}
+  .row .no{display:none}
+  .row .go2{grid-column:1/-1;width:100%;height:46px;border-radius:13px}
+  .row .go2 b{display:inline}
+  .idea{flex-direction:column;align-items:stretch;padding:22px 20px}
+  .idea .btn{width:100%}
+  .stats{gap:22px}
+}
