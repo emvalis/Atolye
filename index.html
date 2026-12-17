@@ -38,7 +38,6 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#110E0B":"#F5EFE4"
       <div class="chip rv" style="--d:0"><i></i>Üretim tezgâhı</div>
       <h1 class="rv" style="--d:1">Fikirden programa,<br><em>üretilen her şey</em></h1>
       <p class="lead rv" style="--d:2">Küçük araçlar, programlar ve adım adım çözümler. İhtiyacınız olanı bulun, hemen kullanın.</p>
-      <ul class="stats rv" style="--d:3"><li><b>1</b>Hazır araç</li><li><b>1</b>Yolda</li><li><b>0 ₺</b>Ücretsiz</li></ul>
     </div>
     <div class="tez-emb rv" style="--d:2" aria-hidden="true" data-emblem="gears"></div>
   </section>
@@ -73,7 +72,7 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#110E0B":"#F5EFE4"
 
   <section class="idea rv" style="--d:0">
     <div><h2>Aradığınız araç yok mu?</h2><p>Bir fikriniz ya da isteğiniz varsa yazın. Atölyede sıradaki işi sizin önerileriniz belirler.</p></div>
-    <a class="btn p" href="https://emvalis.github.io/geri-bildirim/">Fikir gönder →</a>
+    <a class="btn p" href="https://emvalis.github.io/geri-bildirim/">Fikir gönder</a>
   </section>
 </main>
 
@@ -92,6 +91,8 @@ function run(){const v=n(q.value.trim());let c=0;
  rows.forEach(r=>{const m=(cat==='all'||r.dataset.c===cat)&&(!v||n(r.textContent+' '+r.dataset.k).includes(v));r.hidden=!m;if(m)c++});
  e.style.display=c?'none':'block'}
 q.addEventListener('input',run);
+q.addEventListener('keydown',ev=>{if(ev.key==='Escape'){q.value='';run()}
+ if(ev.key==='Enter'){const a=rows.find(r=>!r.hidden&&r.href);if(a)location.href=a.href}});
 segs.forEach(b=>b.onclick=()=>{cat=b.dataset.c;segs.forEach(x=>x.classList.toggle('on',x===b));run()});
 addEventListener('keydown',ev=>{if(ev.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){ev.preventDefault();q.focus()}});
 })();
