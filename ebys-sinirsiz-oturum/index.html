@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E8E6DF" id="themeColorMeta">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔒%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+(function(){var t=null;try{t=localStorage.getItem("emv")}catch(e){}
+if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";
+document.documentElement.setAttribute("data-theme",t);document.documentElement.classList.add("js");
+document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"})();
+</script>
+<title>EBYS Sınırsız Oturum | Emvalis Atölye</title>
+<meta name="description" content="EBYS oturum kapanma uyarısını tek bir yer imiyle devre dışı bırakma aracı.">
+<link rel="stylesheet" href="../assets/atolye.css">
+</head>
+<body>
+<svg id="contours" aria-hidden="true"></svg>
+<div class="grid" aria-hidden="true"></div>
+<div class="ruler top" aria-hidden="true"></div><div class="ruler left" aria-hidden="true"></div>
+<div class="cross a" aria-hidden="true"></div><div class="cross b" aria-hidden="true"></div><div class="cross c" aria-hidden="true"></div><div class="cross d" aria-hidden="true"></div>
+<header>
+  <div class="bar">
+    <a class="logo" href="https://emvalis.github.io/" aria-label="Emvalis ana sayfa">Em<b>valis</b><span class="logo-dot"></span></a>
+    <nav class="bar-r" aria-label="Ana gezinme">
+      <a class="navbtn" href="https://emvalis.github.io/" aria-label="Ana sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span class="lbl">Ana sayfa</span></a>
+      <a class="navbtn on" href="../" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke-dasharray="3 2.4"/><circle cx="12" cy="12" r="2.6"/></svg>Atölye</a>
+      <div class="tog" id="tog" role="switch" aria-checked="false" aria-label="Koyu tema" tabindex="0"><div class="knob" id="knob">☀️</div></div>
+    </nav>
+  </div>
+</header>
+<main class="wide">
+  <a class="back rv" style="--d:0" href="../"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Atölyeye dön</a>
+
+  <section class="hero2" style="margin-top:22px">
+    <div>
+      <div class="emb lock rv" style="--d:0" aria-hidden="true"><i class="lk"><b class="shk"></b><b class="bdy"><b class="led"></b></b></i></div>
+      <div class="chip rv" style="--d:0"><i></i>EBYS · Kurulum</div>
+      <h1 class="rv" style="--d:1">EBYS oturumu<br><em>kapanmasın</em></h1>
+      <p class="lead rv" style="--d:2">Bir süre işlem yapılmayınca çıkan "oturum sonlanacak" uyarısını tek bir yer imiyle devre dışı bırakın. Program kurmanız gerekmez.</p>
+      <div class="cta rv" style="--d:3">
+        <a class="btn p dragbtn" id="bm" href="#" draggable="true">🔒 Ebys Açık Tut</a>
+        <span class="hint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Yer imleri çubuğuna sürükleyin</span>
+        <a class="btn ghost" href="#kurulum">Adımları gör</a>
+      </div>
+      <p class="mobnote">Bu yöntem bilgisayar tarayıcıları için hazırlandı. Telefon tarayıcılarında yer imi kodları genellikle çalışmaz.</p>
+      <ul class="facts rv" style="--d:4">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Program yok</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Tek tık</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Chrome · Edge · Firefox</li>
+      </ul>
+    </div>
+    <div class="demo rv" style="--d:3">
+      <div class="win" aria-hidden="true">
+        <div class="wtop"><i></i><i></i><i></i><div class="url"><span class="u1">emvalis.github.io/atolye/ebys-sinirsiz-oturum/</span><span class="u2">ebyslinki.tkgm.gov.tr</span></div></div>
+        <div class="wbm"><span class="bk hb">Haberler</span><span class="bk tk">Takvim</span><span class="bk eb"><em>2</em>EBYS</span><span class="bk me"><em>3</em>🔒 Ebys Açık Tut</span></div>
+        <div class="wbody">
+          <div class="sc s1">
+            <div class="sh"><b>Em<i>valis</i></b><u>Ana sayfa</u><u class="on">Atölye</u></div>
+            <div class="mchip">● KURULUM</div>
+            <div class="ms-h">EBYS oturumu <b>kapanmasın</b></div>
+            <div class="ms-p">Bir süre işlem yapılmayınca çıkan uyarıyı tek bir yer imiyle devre dışı bırakın. Program kurmanız gerekmez.</div>
+            <div class="slot">🔒 Ebys Açık Tut</div>
+            <div class="mfacts"><span>✓ Program yok</span><span>✓ Tek tık</span><span>✓ Chrome · Edge · Firefox</span></div>
+            <div class="mp l">Sürükleme olmazsa<div class="sk"></div><div class="sk" style="width:70%"></div></div>
+            <div class="mp r">Nasıl kullanılır?<div class="sk"></div><div class="sk" style="width:60%"></div></div>
+          </div>
+          <div class="sc s2"><div class="login"><div class="sk a"></div><div class="fld"><span class="t1">kullanici</span></div><div class="fld"><span class="t2">••••••</span></div><div class="lbtn">Giriş yap</div></div></div>
+          <div class="sc s3"><div class="hdr3"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div><div class="rows"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+            <div class="toast"><span>✓</span><div><b>Aktif</b><small>EBYS oturumu açık kalacak</small></div></div>
+            <div class="badge"><i>●</i> EBYS açık tut: aktif</div>
+          </div>
+        </div>
+        <div class="dragger">🔒 Ebys Açık Tut</div>
+        <svg class="cur" viewBox="0 0 24 24"><path d="M4 2l15 9-6.5 1.6L9.5 19z" fill="#fff" stroke="#0C0F17" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="cap" aria-live="off">
+        <div class="cp c1"><em>1</em><span><b>Düğmeyi yer imleri çubuğuna sürükleyin.</b> Bunu yalnızca bir kez yapacaksınız.</span></div>
+        <div class="cp c2"><em>2</em><span><b>EBYS yer imine tıklayın</b>, kullanıcı adınızı ve parolanızı yazıp giriş yapın.</span></div>
+        <div class="cp c3"><em>3</em><span>Ana ekran açılınca <b>🔒 Ebys Açık Tut</b> yer imine tıklayın.</span></div>
+        <div class="cp c4"><em>✓</em><span><b>Aktif</b> bildirimi çıkar. Sağ alttaki yazı durdukça oturum kapanmaz.</span></div>
+        <div class="pg"><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cols" id="kurulum">
+    <div class="col">
+      <section class="panel rv" style="--d:0">
+        <h2>Sürükleme olmazsa</h2>
+        <p>Kodu kopyalayıp yer imini elle oluşturun. Çubuk görünmüyorsa <code class="k">Ctrl + Shift + B</code> tuşlarına basın.</p>
+        <div class="codebox"><pre id="code"></pre></div>
+        <div style="margin-top:12px"><button class="btn g" id="cp" type="button">Kodu kopyala</button></div>
+        <div class="tabs" role="tablist">
+          <button class="tab on" data-p="c" type="button">Chrome / Edge</button>
+          <button class="tab" data-p="f" type="button">Firefox</button>
+        </div>
+        <ol class="steps pane on" id="c">
+          <li>Yer imleri çubuğuna sağ tıklayın ve <b>Sayfa ekle</b>'yi seçin.</li>
+          <li>Ad kısmına <code class="k">🔒 Ebys Açık Tut</code> yazın.</li>
+          <li>URL kutusuna kopyaladığınız kodu yapıştırın. Başında <code class="k">javascript:</code> yazmalı.</li>
+          <li><b>Kaydet</b>'e basın.</li>
+        </ol>
+        <ol class="steps pane" id="f">
+          <li>Yer imleri çubuğuna sağ tıklayın ve <b>Yer imi ekle</b>'yi seçin.</li>
+          <li>Ad kısmına <code class="k">🔒 Ebys Açık Tut</code> yazın.</li>
+          <li>Adres kutusuna kopyaladığınız kodu yapıştırın.</li>
+          <li><b>Kaydet</b>'e basın.</li>
+        </ol>
+      </section>
+    </div>
+    <div class="col">
+      <section class="panel rv" style="--d:1">
+        <h2>Nasıl kullanılır?</h2>
+        <ol class="steps">
+          <li>EBYS yer iminizle sisteme girin, kullanıcı adı ve parolanızı yazın.</li>
+          <li>Ana ekran tamamen yüklenince <b>🔒 Ebys Açık Tut</b> yer imine tıklayın.</li>
+          <li>Ekranın ortasında <span class="ok">Aktif</span> bildirimi çıkar, sağ altta <span class="ok">EBYS açık tut: aktif</span> yazısı kalır.</li>
+        </ol>
+      </section>
+      <section class="panel rv" style="--d:2">
+        <h2>Dikkat edin</h2>
+        <ul class="warn">
+          <li>Sayfayı yenilerseniz (F5) ya da yeniden giriş yaparsanız sağ alttaki yazı kaybolur. Yer imine <b>tekrar tıklayın</b>.</li>
+          <li>Yer imine mutlaka EBYS sayfası açıkken tıklayın. Boş sekmede ve Chrome'un yeni sekme sayfasında çalışmaz.</li>
+          <li>Bazı kurum bilgisayarlarında tarayıcı bu tür yer imlerini engelleyebilir.</li>
+          <li>Kullanmadan önce kurumunuzun oturum güvenliği kurallarına uygun olduğundan emin olun.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+<footer>
+  <span>© Emvalis · Tapu ve Kadastro Programları</span>
+  <span id="coord" aria-hidden="true">E 000000.00 · N 0000000.00</span>
+</footer>
+<script src="../assets/atolye.js"></script>
+<script>
+(()=>{
+const dm=document.querySelector('.demo'),win=dm.querySelector('.win');
+const box=document.createElement('div');box.style.cssText='position:relative;overflow:hidden';dm.insertBefore(box,win);box.appendChild(win);
+function fit(){const s=Math.min(1.3,dm.clientWidth/600);win.style.transform='scale('+s+')';win.style.marginLeft=Math.max(0,(dm.clientWidth-600*s)/2)+'px';box.style.height=(win.offsetHeight*s)+'px'}
+fit();addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(dm);
+const code=String.raw`javascript:(function(){var t=top,d=t.document;function s(w){try{w.ISbirDahaSorma=true;for(var i=0;i<w.frames.length;i++)s(w.frames[i])}catch(e){}}s(t);clearInterval(t.__e);t.__e=setInterval(function(){s(t)},1e3);function k(i,c,h){var x=d.getElementById(i);x&&x.remove();x=d.createElement('div');x.id=i;x.style.cssText='position:fixed;z-index:999999;font:13px system-ui;color:#fff;background:rgba(20,30,25,.85);'+c;x.innerHTML=h;(d.body||d.documentElement).append(x);return x}k('ebysK','bottom:2px;right:12px;padding:7px 12px;border-radius:20px','<b style="color:#2ecc71">●</b> EBYS açık tut: aktif');var p=k('ebysP','top:50%;left:50%;transform:translate(-50%,-50%) scale(.85);opacity:0;transition:.35s;display:flex;align-items:center;gap:16px;backdrop-filter:blur(18px);border:1px solid #fff3;padding:22px 32px;border-radius:22px;box-shadow:0 12px 40px #0006','<div style="width:44px;height:44px;border-radius:50%;background:#2ecc71;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 0 0 5px #2ecc7144">✓</div><div><b style="font-size:19px">Aktif</b><br><small style="font-size:13px;opacity:.85">EBYS oturumu açık kalacak</small></div>');setTimeout(function(){p.style.opacity=1;p.style.transform='translate(-50%,-50%)'},20);setTimeout(function(){p.style.opacity=0},2100);setTimeout(function(){p.remove()},2500)})();`;
+const bm=document.getElementById('bm'),cp=document.getElementById('cp');
+document.getElementById('code').textContent=code;bm.setAttribute('href',code);
+bm.addEventListener('click',e=>{e.preventDefault();cp.focus();cp.textContent='Bu düğme sürüklenir, tıklanmaz';setTimeout(()=>cp.textContent='Kodu kopyala',2400)});
+cp.onclick=async()=>{try{await navigator.clipboard.writeText(code)}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('code'));getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}
+ cp.textContent='Kopyalandı ✓';setTimeout(()=>cp.textContent='Kodu kopyala',2000)};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.tab,.pane').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');document.getElementById(b.dataset.p).classList.add('on')});
+})();
+</script>
+</body>
+</html>
