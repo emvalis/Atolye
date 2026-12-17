@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#E8E6DF" id="themeColorMeta">
+<meta name="theme-color" content="#F5EFE4" id="themeColorMeta">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚙️%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,17 +13,14 @@
 (function(){var t=null;try{t=localStorage.getItem("emv")}catch(e){}
 if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";
 document.documentElement.setAttribute("data-theme",t);document.documentElement.classList.add("js");
-document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"})();
+document.getElementById("themeColorMeta").content=t==="dark"?"#110E0B":"#F5EFE4"})();
 </script>
 <title>Emvalis Atölye | Programlar, fikirler ve çözümler</title>
 <meta name="description" content="Emvalis Atölye: programlar, fikirler ve adım adım çözümler tek yerde.">
 <link rel="stylesheet" href="assets/atolye.css">
+<link rel="stylesheet" href="assets/atolye-theme.css">
 </head>
 <body>
-<svg id="contours" aria-hidden="true"></svg>
-<div class="grid" aria-hidden="true"></div>
-<div class="ruler top" aria-hidden="true"></div><div class="ruler left" aria-hidden="true"></div>
-<div class="cross a" aria-hidden="true"></div><div class="cross b" aria-hidden="true"></div><div class="cross c" aria-hidden="true"></div><div class="cross d" aria-hidden="true"></div>
 <header>
   <div class="bar">
     <a class="logo" href="https://emvalis.github.io/" aria-label="Emvalis ana sayfa">Em<b>valis</b><span class="logo-dot"></span></a>
@@ -34,45 +31,52 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
     </nav>
   </div>
 </header>
-<main class="center">
-  <div class="emb gears rv" style="--d:0" aria-hidden="true" data-emblem="gears"></div>
-  <div class="chip rv" style="--d:0"><i></i>Emvalis Atölye</div>
-  <h1 class="rv" style="--d:1">Fikirden programa,<br><em>üretilen her şey</em></h1>
-  <p class="lead rv" style="--d:2">Programlar, fikirler ve adım adım çözümler burada. Aradığınız konuyu yazın ya da kartlardan seçin.</p>
-  <div class="search rv" style="--d:3">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Ara: ebys, program, fikir" autocomplete="off" aria-label="Ara">
-    <kbd>/</kbd>
+
+<main class="tez">
+  <section class="hero3">
+    <div>
+      <div class="chip rv" style="--d:0"><i></i>Üretim tezgâhı</div>
+      <h1 class="rv" style="--d:1">Fikirden programa,<br><em>üretilen her şey</em></h1>
+      <p class="lead rv" style="--d:2">Küçük araçlar, programlar ve adım adım çözümler. İhtiyacınız olanı bulun, hemen kullanın.</p>
+      <ul class="stats rv" style="--d:3"><li><b>1</b>Hazır araç</li><li><b>1</b>Yolda</li><li><b>0 ₺</b>Ücretsiz</li></ul>
+    </div>
+    <div class="tez-emb rv" style="--d:2" aria-hidden="true" data-emblem="gears"></div>
+  </section>
+
+  <div class="tbar rv" style="--d:4">
+    <div class="sch">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Ara: ebys, program, çözüm" autocomplete="off" aria-label="Atölyede ara">
+      <kbd>/</kbd>
+    </div>
+    <div class="seg" role="tablist" aria-label="Kategori">
+      <button type="button" class="on" data-c="all">Tümü <em></em></button>
+      <button type="button" data-c="arac">Araçlar <em></em></button>
+      <button type="button" data-c="program">Programlar <em></em></button>
+    </div>
   </div>
 
-  <div class="toolrow rv" style="--d:4">
-    <button class="btn g" id="sortReset" type="button" style="display:none">↺ Varsayılana dön</button>
-    <button class="btn g" id="sortBtn" type="button">⇅ Sırala</button>
-  </div>
-
-  <div class="cards" id="list" style="width:100%">
-    <a class="card rv" style="--d:5" data-id="ebys-sinirsiz-oturum" href="ebys-sinirsiz-oturum/" data-k="ebys belgenet oturum açık tut kapanma zaman aşımısınırsız">
-      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-      <h3>EBYS Sınırsız Oturum</h3>
-      <p>Oturum kapanma uyarısını devre dışı bırakın. Tek bir yer imiyle kurulur, program gerekmez.</p>
-      <div class="meta"><span>Kurulum</span><span class="go">Aç <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  <div class="cat" id="list">
+    <a class="row rv" style="--d:5" data-c="arac" href="ebys-sinirsiz-oturum/" data-k="ebys belgenet oturum açık tut kapanma zaman aşımı sınırsız yer imi">
+      <span class="no">01</span>
+      <div class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+      <div class="tx"><h3>EBYS Sınırsız Oturum</h3><p>Oturum kapanma uyarısını devre dışı bırakın. Tek bir yer imiyle kurulur, program gerekmez.</p><div class="tg"><span class="tag ok">Hazır</span><span class="tag">Yer imi</span><span class="tag">Kurulum yok</span></div></div>
+      <span class="go2"><b>Aç</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
     </a>
-    <a class="card rv" style="--d:6" data-id="geri-bildirim" href="https://emvalis.github.io/geri-bildirim/" data-k="fikir öneri geri bildirim istek şikayet">
-      <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
-      <h3>Fikir ve öneri</h3>
-      <p>Bir fikriniz, isteğiniz ya da öneriniz mi var? Buradan bize iletin.</p>
-      <div class="meta"><span>Geri bildirim</span><span class="go">Öneride bulun <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-    </a>
-    <div class="card soon rv" style="--d:7" data-id="ilk-program" data-k="program yakında">
-      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-      <h3>İlk program</h3>
-      <p>Geliştirdiğimiz programlar çıktıkça burada yer alacak.</p>
-      <div class="meta"><span>Program · Yakında</span></div>
+    <div class="row soon rv" style="--d:6" data-c="program" data-k="program yakında">
+      <span class="no">02</span>
+      <div class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <div class="tx"><h3>İlk program</h3><p>Geliştirdiğimiz programlar çıktıkça burada yer alacak.</p><div class="tg"><span class="tag">Yakında</span><span class="tag">Program</span></div></div>
     </div>
   </div>
   <p class="empty" id="e">Sonuç bulunamadı. Başka bir kelime deneyin.</p>
+
+  <section class="idea rv" style="--d:0">
+    <div><h2>Aradığınız araç yok mu?</h2><p>Bir fikriniz ya da isteğiniz varsa yazın. Atölyede sıradaki işi sizin önerileriniz belirler.</p></div>
+    <a class="btn p" href="https://emvalis.github.io/geri-bildirim/">Fikir gönder →</a>
+  </section>
 </main>
-<div class="stoast" id="st" role="status"></div>
+
 <footer>
   <span>© Emvalis · Tapu ve Kadastro Programları</span>
   <span id="coord" aria-hidden="true">E 000000.00 · N 0000000.00</span>
@@ -80,60 +84,16 @@ document.getElementById("themeColorMeta").content=t==="dark"?"#080A0F":"#E8E6DF"
 <script src="assets/atolye.js"></script>
 <script>
 (()=>{
-const q=document.getElementById('q'),grid=document.getElementById('list'),e=document.getElementById('e');
-const sortBtn=document.getElementById('sortBtn'),sortReset=document.getElementById('sortReset'),st=document.getElementById('st');
-const KEY='emv_atolye_order';           // tema anahtarı 'emv' ile aynı yerde (localStorage) tutulur
-const ls={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(x){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(x){}},del(){try{localStorage.removeItem(KEY)}catch(x){}}};
-const all=()=>[...grid.querySelectorAll('.card')];
-const DEF=all().map(c=>c.dataset.id);
-const n=s=>s.toLocaleLowerCase('tr').trim();
-let tt;function toast(m){st.textContent=m;st.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>st.classList.remove('on'),2200)}
-
-/* Arama */
-function run(){const v=n(q.value);let c=0;
- all().forEach(x=>{const m=!v||n(x.textContent+' '+x.dataset.k).includes(v);x.style.display=m?'':'none';if(m)c++});
+const q=document.getElementById('q'),e=document.getElementById('e');
+const rows=[...document.querySelectorAll('.row')],segs=[...document.querySelectorAll('.seg button')];
+const n=s=>s.toLocaleLowerCase('tr');let cat='all';
+segs.forEach(b=>{b.querySelector('em').textContent=b.dataset.c==='all'?rows.length:rows.filter(r=>r.dataset.c===b.dataset.c).length});
+function run(){const v=n(q.value.trim());let c=0;
+ rows.forEach(r=>{const m=(cat==='all'||r.dataset.c===cat)&&(!v||n(r.textContent+' '+r.dataset.k).includes(v));r.hidden=!m;if(m)c++});
  e.style.display=c?'none':'block'}
 q.addEventListener('input',run);
-addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==q&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){ev.preventDefault();q.focus()}});
-
-/* Kart sıralama: sürükle-bırak ya da ◀ ▶ */
-all().forEach(c=>{
- const mv=document.createElement('div');mv.className='mv';
- mv.innerHTML='<button type="button" data-d="-1" aria-label="Öne al">◀</button><button type="button" data-d="1" aria-label="Sona al">▶</button>';
- mv.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;ev.preventDefault();ev.stopPropagation();moveCard(c,+b.dataset.d)};
- c.appendChild(mv);
-});
-function isCustom(){return all().some((c,i)=>c.dataset.id!==DEF[i])}
-function updateUI(){sortReset.style.display=(document.body.classList.contains('sorting')&&isCustom())?'':'none'}
-function save(){ls.set(all().map(c=>c.dataset.id));updateUI()}
-function moveCard(c,d){
- if(d<0){const p=c.previousElementSibling;if(p)grid.insertBefore(c,p)}
- else{const nx=c.nextElementSibling;if(nx)grid.insertBefore(c,nx.nextElementSibling)}
- save();c.scrollIntoView({block:'nearest',behavior:'smooth'});
-}
-(()=>{const s=ls.get();if(!Array.isArray(s))return;
- const rank=id=>{const i=s.indexOf(id);return i<0?999:i};
- all().sort((a,b)=>rank(a.dataset.id)-rank(b.dataset.id)).forEach(c=>grid.appendChild(c))})();
-updateUI();
-function toggleSort(){
- const on=document.body.classList.toggle('sorting');
- sortBtn.classList.toggle('on',on);sortBtn.textContent=on?'✓ Bitti':'⇅ Sırala';
- all().forEach(c=>c.draggable=on);updateUI();
- if(on)toast('Kartları sürükleyin veya ◀ ▶ ile taşıyın');
-}
-sortBtn.onclick=toggleSort;
-sortReset.onclick=()=>{DEF.forEach(id=>grid.appendChild(grid.querySelector('.card[data-id="'+id+'"]')));ls.del();updateUI();toast('Varsayılan sıralamaya dönüldü')};
-let dragEl=null;
-grid.addEventListener('dragstart',ev=>{const c=ev.target.closest('.card');if(!c||!document.body.classList.contains('sorting'))return;
- dragEl=c;c.classList.add('dragging');ev.dataTransfer.effectAllowed='move';ev.dataTransfer.setData('text/plain',c.dataset.id)});
-grid.addEventListener('dragover',ev=>{if(!dragEl)return;ev.preventDefault();
- const t=ev.target.closest('.card');if(!t||t===dragEl)return;
- const after=dragEl.compareDocumentPosition(t)&Node.DOCUMENT_POSITION_FOLLOWING;
- grid.insertBefore(dragEl,after?t.nextElementSibling:t)});
-grid.addEventListener('drop',ev=>{if(dragEl)ev.preventDefault()});
-grid.addEventListener('dragend',()=>{if(!dragEl)return;dragEl.classList.remove('dragging');dragEl=null;save()});
-/* Sırala modundayken kartlar bağlantıya gitmesin */
-grid.addEventListener('click',ev=>{if(document.body.classList.contains('sorting')&&!ev.target.closest('.mv')){ev.preventDefault();ev.stopPropagation()}},true);
+segs.forEach(b=>b.onclick=()=>{cat=b.dataset.c;segs.forEach(x=>x.classList.toggle('on',x===b));run()});
+addEventListener('keydown',ev=>{if(ev.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){ev.preventDefault();q.focus()}});
 })();
 </script>
 </body>
